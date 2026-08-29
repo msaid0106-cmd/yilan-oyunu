@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#0b1017" />
+    <title>Yılan Oyunu</title>
+  </head>
+  <body>
+    <main id="app">
+      <section id="screen-start" class="screen">
+        <h1>Yılan Oyunu</h1>
+        <p class="stat">En yüksek skor: <strong id="start-highscore">0</strong></p>
+        <button id="btn-start" class="btn" type="button">Başla</button>
+        <p class="hint">Ok tuşları / WASD · Space duraklat · R yeniden başlat</p>
+      </section>
+
+      <section id="screen-game" class="screen is-hidden">
+        <header class="topbar">
+          <span class="label">Skor</span>
+          <strong id="score">0</strong>
+          <button id="btn-pause" class="btn btn-ghost" type="button">Duraklat</button>
+        </header>
+        <div id="stage" class="stage">
+          <canvas id="board" width="400" height="400"></canvas>
+          <div id="pause-badge" class="badge is-hidden">Duraklatıldı</div>
+        </div>
+      </section>
+
+      <section id="screen-over" class="screen is-hidden">
+        <h2>Oyun Bitti</h2>
+        <p class="stat">Skor: <strong id="over-score">0</strong></p>
+        <p class="stat">En yüksek skor: <strong id="over-highscore">0</strong></p>
+        <button id="btn-again" class="btn" type="button">Tekrar Oyna</button>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
